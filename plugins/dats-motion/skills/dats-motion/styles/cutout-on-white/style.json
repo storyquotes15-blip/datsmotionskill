@@ -1,0 +1,27 @@
+{
+ "slug": "cutout-on-white",
+ "name": "Cutout on White",
+ "name_id": "Cutout di Putih",
+ "cat": "pop",
+ "palette": [
+  "#F7F7F5",
+  "#121212",
+  "#8E8E8E",
+  "#7B61FF"
+ ],
+ "fonts": [
+  "Inter",
+  "Crimson Text"
+ ],
+ "pacing": {
+  "cuts_per_10s": 5.2,
+  "typical_seconds": 31,
+  "shot_seconds": 1.9,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Pop & Grafis",
+  "Pop & Graphic"
+ ],
+ "demo": false
+}

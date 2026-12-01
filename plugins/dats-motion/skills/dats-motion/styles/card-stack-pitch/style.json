@@ -1,0 +1,27 @@
+{
+ "slug": "card-stack-pitch",
+ "name": "Card Stack Pitch",
+ "name_id": "Kartu Bertumpuk",
+ "cat": "product",
+ "palette": [
+  "#03191C",
+  "#0E3B40",
+  "#FFFFFF",
+  "#63F2FF"
+ ],
+ "fonts": [
+  "Inter Display",
+  "Gelasio"
+ ],
+ "pacing": {
+  "cuts_per_10s": 1.8,
+  "typical_seconds": 30,
+  "shot_seconds": 5.7,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Produk & SaaS",
+  "Product & SaaS"
+ ],
+ "demo": false
+}

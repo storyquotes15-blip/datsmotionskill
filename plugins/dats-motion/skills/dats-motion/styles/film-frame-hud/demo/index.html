@@ -1,0 +1,28 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>film-frame-hud demo</title>
+<link rel="stylesheet" href="../../../kit/base.css"><style></style></head>
+<body data-w="1080" data-h="1920" data-dur="8.0">
+
+<section class="scene bg-grid-paper" data-win="0 2.7" style="color:#111">
+ <div class="film-frame" data-a="KODAK 400 · 12A" data-b="▶ 13" style="color:#111;border-color:rgba(0,0,0,.4)"></div>
+ <div class="abs polaroid" data-in="dropIn .1 .4" data-vars="--r:-5deg" style="left:140px;top:520px;width:380px;height:440px"><div style="height:100%;background:linear-gradient(#555,#222)"></div></div>
+ <div class="abs polaroid" data-in="dropIn .35 .4" data-vars="--r:6deg" style="left:560px;top:600px;width:380px;height:440px"><div style="height:100%;background:linear-gradient(#777,#333)"></div></div>
+ <div class="abs serif ital" data-in="fadeUp .6 .4" style="left:120px;top:1180px;font-size:80px">setiap pengusaha</div>
+ <div class="abs" data-in="fadeUp .9 .4" style="left:120px;top:1290px;font-size:64px;font-family:'Comic Relief',cursive;color:#e3262e">perlu tahu ini →</div>
+</section>
+<section class="scene" data-win="2.7 5.4" style="background:#0e0e0e">
+ <div class="film-frame" data-a="SCENE 02 · TAKE 4" data-b="00:00:03:12" style="color:#f1eee8"></div>
+ <div class="abs outline cond" style="left:-40px;top:300px;font-size:520px;--stroke:rgba(255,255,255,.18)" data-in="driftX 2.7 2.7 linear" data-vars="--mx:-160px">ORANG</div>
+ <div class="hud" data-in="popIn 3.0 .35" style="left:300px;top:760px;--s:480px"></div>
+ <div class="center"><div class="cond" data-in="slam 3.3 .4" style="font-size:170px;color:#f1eee8">NOTICE</div><div class="mono" data-in="fadeIn 3.7 .3" style="font-size:34px;color:#39ff88;letter-spacing:.2em">[ TARGET TERKUNCI ]</div></div>
+</section>
+<section class="scene" data-win="5.4 8" style="background:#f1eee8;color:#111">
+ <div class="film-frame" data-a="FINAL · 9:16" data-b="■ REC" style="color:#111;border-color:rgba(0,0,0,.35)"></div>
+ <div class="center"><div class="hud" style="position:relative;--s:640px;--c:#111;display:flex;align-items:center;justify-content:center" data-in="popIn 5.5 .35"><div class="cond" style="font-size:120px" data-in="glitch 5.7 .3">CUKUP<br>TERLIHAT.</div></div></div>
+ <svg class="abs" width="1080" height="1920" style="left:0;top:0"><path d="M300 1380 C 420 1460 660 1460 800 1370" stroke="#e3262e" stroke-width="10" fill="none" stroke-linecap="round" stroke-dasharray="700" style="--len:700" data-in="draw 6.2 .5"/></svg>
+</section>
+<svg class="cursor" id="cursor" viewBox="0 0 28 35" style="display:none"><path d="M2 2 L2 28 L9 21.5 L13.5 32 L18 30 L13.5 20 L23 20 Z" fill="#fff" stroke="#111" stroke-width="2" stroke-linejoin="round"/></svg>
+<script src="../../../kit/engine.js"></script>
+<script>
+const {$,$$,clamp,ease,range,lerp}=Film;
+
+</script></body></html>

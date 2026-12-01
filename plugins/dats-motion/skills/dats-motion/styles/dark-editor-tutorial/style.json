@@ -1,0 +1,27 @@
+{
+ "slug": "dark-editor-tutorial",
+ "name": "Dark Editor Tutorial",
+ "name_id": "Tutorial Editor Gelap",
+ "cat": "screen",
+ "palette": [
+  "#0E0E10",
+  "#2A2A2E",
+  "#FFB800",
+  "#E02020"
+ ],
+ "fonts": [
+  "Inter",
+  "Archivo Black"
+ ],
+ "pacing": {
+  "cuts_per_10s": 0.9,
+  "typical_seconds": 39,
+  "shot_seconds": 11.1,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Layar & Tutorial",
+  "Screen & Tutorial"
+ ],
+ "demo": false
+}

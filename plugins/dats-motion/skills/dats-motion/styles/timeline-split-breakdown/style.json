@@ -1,0 +1,27 @@
+{
+ "slug": "timeline-split-breakdown",
+ "name": "Timeline Split Breakdown",
+ "name_id": "Breakdown Layar Terbelah",
+ "cat": "screen",
+ "palette": [
+  "#111111",
+  "#2A2A2A",
+  "#F5A524",
+  "#C6F432"
+ ],
+ "fonts": [
+  "Archivo Black",
+  "Inter"
+ ],
+ "pacing": {
+  "cuts_per_10s": 0.0,
+  "typical_seconds": 29,
+  "shot_seconds": "one-take",
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Layar & Tutorial",
+  "Screen & Tutorial"
+ ],
+ "demo": false
+}

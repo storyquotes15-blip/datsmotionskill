@@ -1,0 +1,28 @@
+{
+ "slug": "clean-white-saas",
+ "name": "Clean White SaaS",
+ "name_id": "SaaS Putih Bersih",
+ "cat": "product",
+ "palette": [
+  "#FAFAFA",
+  "#111111",
+  "#45D483",
+  "#B9A6FF"
+ ],
+ "fonts": [
+  "Inter Display",
+  "Inter",
+  "Crimson Text"
+ ],
+ "pacing": {
+  "cuts_per_10s": 1.9,
+  "typical_seconds": 24,
+  "shot_seconds": 5.3,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Produk & SaaS",
+  "Product & SaaS"
+ ],
+ "demo": false
+}

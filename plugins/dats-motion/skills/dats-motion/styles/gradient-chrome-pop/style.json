@@ -1,0 +1,27 @@
+{
+ "slug": "gradient-chrome-pop",
+ "name": "Gradient Chrome Pop",
+ "name_id": "Pop Gradien Krom",
+ "cat": "pop",
+ "palette": [
+  "#0B0B1E",
+  "#FFFFFF",
+  "#FF3CAC",
+  "#2B86C5"
+ ],
+ "fonts": [
+  "Archivo Black",
+  "Inter Display"
+ ],
+ "pacing": {
+  "cuts_per_10s": 4.2,
+  "typical_seconds": 20,
+  "shot_seconds": 2.4,
+  "ref_aspect": "16:9"
+ },
+ "category": [
+  "Pop & Grafis",
+  "Pop & Graphic"
+ ],
+ "demo": false
+}

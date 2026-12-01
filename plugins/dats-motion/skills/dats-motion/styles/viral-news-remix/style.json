@@ -1,0 +1,28 @@
+{
+ "slug": "viral-news-remix",
+ "name": "Viral News Remix",
+ "name_id": "Remix Berita Viral",
+ "cat": "collage",
+ "palette": [
+  "#0D0D0D",
+  "#F3EEE4",
+  "#E53935",
+  "#22D3EE"
+ ],
+ "fonts": [
+  "Gelasio",
+  "Inter",
+  "Anton"
+ ],
+ "pacing": {
+  "cuts_per_10s": 9.6,
+  "typical_seconds": 31,
+  "shot_seconds": 1.0,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Kolase & Kertas",
+  "Collage & Paper"
+ ],
+ "demo": false
+}

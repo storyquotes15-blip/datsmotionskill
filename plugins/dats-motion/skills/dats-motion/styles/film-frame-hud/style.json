@@ -1,0 +1,28 @@
+{
+ "slug": "film-frame-hud",
+ "name": "Film Frame HUD",
+ "name_id": "Bingkai Film HUD",
+ "cat": "type",
+ "palette": [
+  "#0E0E0E",
+  "#F1EEE8",
+  "#E3262E",
+  "#39FF88"
+ ],
+ "fonts": [
+  "Anton",
+  "Inter",
+  "Anonymous Pro"
+ ],
+ "pacing": {
+  "cuts_per_10s": 4.4,
+  "typical_seconds": 35,
+  "shot_seconds": 2.3,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Tipografi & Minimal",
+  "Type & Minimal"
+ ],
+ "demo": true
+}

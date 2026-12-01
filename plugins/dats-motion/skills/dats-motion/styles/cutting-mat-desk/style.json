@@ -1,0 +1,28 @@
+{
+ "slug": "cutting-mat-desk",
+ "name": "Cutting Mat Desk",
+ "name_id": "Meja Alas Potong",
+ "cat": "collage",
+ "palette": [
+  "#1F5C45",
+  "#2E7D5B",
+  "#F5F0E6",
+  "#F4A62A"
+ ],
+ "fonts": [
+  "Gelasio",
+  "Inter",
+  "Anton"
+ ],
+ "pacing": {
+  "cuts_per_10s": 3.1,
+  "typical_seconds": 37,
+  "shot_seconds": 3.2,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Kolase & Kertas",
+  "Collage & Paper"
+ ],
+ "demo": false
+}

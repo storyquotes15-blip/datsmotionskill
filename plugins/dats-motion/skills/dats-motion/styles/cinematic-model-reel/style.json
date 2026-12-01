@@ -1,0 +1,27 @@
+{
+ "slug": "cinematic-model-reel",
+ "name": "Cinematic Model Reel",
+ "name_id": "Reel Model Sinematik",
+ "cat": "product",
+ "palette": [
+  "#0B0B0B",
+  "#D84A1B",
+  "#F3E9DC",
+  "#3BA6FF"
+ ],
+ "fonts": [
+  "Inter Display",
+  "Anonymous Pro"
+ ],
+ "pacing": {
+  "cuts_per_10s": 6.3,
+  "typical_seconds": 30,
+  "shot_seconds": 1.6,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Produk & SaaS",
+  "Product & SaaS"
+ ],
+ "demo": false
+}

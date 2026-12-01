@@ -1,0 +1,27 @@
+{
+ "slug": "sports-archive-collage",
+ "name": "Sports Archive Collage",
+ "name_id": "Kolase Arsip Olahraga",
+ "cat": "history",
+ "palette": [
+  "#0E5E2F",
+  "#F4E9D0",
+  "#F5C400",
+  "#FFFFFF"
+ ],
+ "fonts": [
+  "Anton",
+  "Gelasio"
+ ],
+ "pacing": {
+  "cuts_per_10s": 4.5,
+  "typical_seconds": 36,
+  "shot_seconds": 2.2,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Sejarah & Dokumenter",
+  "History & Documentary"
+ ],
+ "demo": false
+}

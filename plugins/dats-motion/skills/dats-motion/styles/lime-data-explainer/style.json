@@ -1,0 +1,27 @@
+{
+ "slug": "lime-data-explainer",
+ "name": "Lime Data Explainer",
+ "name_id": "Data Limau",
+ "cat": "product",
+ "palette": [
+  "#F4F4F0",
+  "#1A2410",
+  "#C6F432",
+  "#2B2B2B"
+ ],
+ "fonts": [
+  "Inter Display",
+  "Inter"
+ ],
+ "pacing": {
+  "cuts_per_10s": 1.6,
+  "typical_seconds": 33,
+  "shot_seconds": 6.5,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Produk & SaaS",
+  "Product & SaaS"
+ ],
+ "demo": false
+}

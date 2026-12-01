@@ -1,0 +1,24 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>sunburst-pop demo</title>
+<link rel="stylesheet" href="../../../kit/base.css"><style></style></head>
+<body data-w="1080" data-h="1920" data-dur="8.0">
+
+<section class="scene" data-win="0 2.7" style="background:#111">
+ <div class="sunburst" style="--c1:#e8261f;--c2:#111" data-in="spinC 0 2.7 linear" data-vars="--turn:40deg"></div>
+ <div class="center"><div class="cond" data-in="slam .2 .45" style="font-size:230px;color:#fff;text-shadow:0 12px 0 #000">1 MILIAR</div>
+ <div class="cond" data-in="fadeUp .7 .4" style="font-size:80px;color:#f6c700">DALAM 72 JAM</div></div>
+</section>
+<section class="scene" data-win="2.7 5.4" style="background:#ff8a00">
+ <div class="sunburst" style="--c1:#ff8a00;--c2:#ffb347" data-in="spinC 2.7 2.7 linear" data-vars="--turn:-50deg"></div>
+ <div class="center"><div data-in="bounceIn 2.8 .5" style="width:420px;height:560px;border-radius:200px 200px 40px 40px;background:linear-gradient(#2b2b2b,#111);border:10px solid #fff;display:flex;align-items:center;justify-content:center;font-size:200px">🎮</div>
+ <div class="cond" data-in="slam 3.4 .4" style="font-size:120px;color:#111;margin-top:40px">SEMUA ORANG BILANG</div><div class="cond" data-in="slam 3.8 .4" style="font-size:150px;color:#fff;-webkit-text-stroke:4px #111">GAGAL</div></div>
+</section>
+<section class="scene" data-win="5.4 8" style="background:#f6c700">
+ <div class="sunburst" style="--c1:#f6c700;--c2:#ffe066" data-in="spinC 5.4 2.6 linear" data-vars="--turn:40deg"></div>
+ <div class="center" data-in="shake 6.2 .35"><div class="cond" data-in="slam 5.5 .45" style="font-size:200px;color:#111">MEREKA</div><div class="cond" data-in="slam 5.9 .45" style="font-size:200px;color:#e8261f;text-shadow:0 10px 0 #111">SALAH.</div></div>
+</section>
+<svg class="cursor" id="cursor" viewBox="0 0 28 35" style="display:none"><path d="M2 2 L2 28 L9 21.5 L13.5 32 L18 30 L13.5 20 L23 20 Z" fill="#fff" stroke="#111" stroke-width="2" stroke-linejoin="round"/></svg>
+<script src="../../../kit/engine.js"></script>
+<script>
+const {$,$$,clamp,ease,range,lerp}=Film;
+
+</script></body></html>

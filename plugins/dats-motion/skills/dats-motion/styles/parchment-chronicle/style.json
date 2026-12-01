@@ -1,0 +1,28 @@
+{
+ "slug": "parchment-chronicle",
+ "name": "Parchment Chronicle",
+ "name_id": "Kronik Perkamen",
+ "cat": "history",
+ "palette": [
+  "#E8D8B5",
+  "#3B2A1A",
+  "#8B1E1E",
+  "#C9A35A"
+ ],
+ "fonts": [
+  "Gelasio",
+  "Crimson Text",
+  "Bitter"
+ ],
+ "pacing": {
+  "cuts_per_10s": 2.4,
+  "typical_seconds": 40,
+  "shot_seconds": 4.2,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Sejarah & Dokumenter",
+  "History & Documentary"
+ ],
+ "demo": true
+}

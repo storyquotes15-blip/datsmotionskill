@@ -1,0 +1,27 @@
+{
+ "slug": "light-prompt-saas",
+ "name": "Light Prompt SaaS",
+ "name_id": "SaaS Prompt Terang",
+ "cat": "product",
+ "palette": [
+  "#F2F3F5",
+  "#141414",
+  "#3B82F6",
+  "#FF6B6B"
+ ],
+ "fonts": [
+  "Inter",
+  "Crimson Text"
+ ],
+ "pacing": {
+  "cuts_per_10s": 1.9,
+  "typical_seconds": 32,
+  "shot_seconds": 5.3,
+  "ref_aspect": "16:9"
+ },
+ "category": [
+  "Produk & SaaS",
+  "Product & SaaS"
+ ],
+ "demo": true
+}

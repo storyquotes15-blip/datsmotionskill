@@ -1,0 +1,27 @@
+{
+ "slug": "grunge-kinetic-mv",
+ "name": "Grunge Kinetic MV",
+ "name_id": "Kinetik Grunge Musik",
+ "cat": "type",
+ "palette": [
+  "#000000",
+  "#FFFFFF",
+  "#D7141A",
+  "#F5C400"
+ ],
+ "fonts": [
+  "Anton",
+  "Archivo Black"
+ ],
+ "pacing": {
+  "cuts_per_10s": 21.3,
+  "typical_seconds": 17,
+  "shot_seconds": 0.5,
+  "ref_aspect": "1:1"
+ },
+ "category": [
+  "Tipografi & Minimal",
+  "Type & Minimal"
+ ],
+ "demo": false
+}

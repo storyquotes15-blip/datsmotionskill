@@ -1,0 +1,27 @@
+{
+ "slug": "museum-gallery",
+ "name": "Museum Gallery",
+ "name_id": "Galeri Museum",
+ "cat": "history",
+ "palette": [
+  "#2A1E16",
+  "#C79A4B",
+  "#F0E6D2",
+  "#8B2E1E"
+ ],
+ "fonts": [
+  "Gelasio",
+  "Crimson Text"
+ ],
+ "pacing": {
+  "cuts_per_10s": 1.4,
+  "typical_seconds": 35,
+  "shot_seconds": 7.1,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Sejarah & Dokumenter",
+  "History & Documentary"
+ ],
+ "demo": false
+}

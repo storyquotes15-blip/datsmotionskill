@@ -1,0 +1,27 @@
+{
+ "slug": "red-grunge-editorial",
+ "name": "Red Grunge Editorial",
+ "name_id": "Editorial Merah Grunge",
+ "cat": "pop",
+ "palette": [
+  "#6E0B14",
+  "#1A1A1A",
+  "#F2F2F2",
+  "#C9C9C9"
+ ],
+ "fonts": [
+  "Gelasio",
+  "Anton"
+ ],
+ "pacing": {
+  "cuts_per_10s": 3.3,
+  "typical_seconds": 35,
+  "shot_seconds": 3.0,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Pop & Grafis",
+  "Pop & Graphic"
+ ],
+ "demo": false
+}

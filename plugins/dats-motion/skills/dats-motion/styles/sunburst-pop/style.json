@@ -1,0 +1,27 @@
+{
+ "slug": "sunburst-pop",
+ "name": "Sunburst Pop",
+ "name_id": "Pop Sinar Matahari",
+ "cat": "pop",
+ "palette": [
+  "#E8261F",
+  "#111111",
+  "#FF8A00",
+  "#F6C700"
+ ],
+ "fonts": [
+  "Anton",
+  "Archivo Black"
+ ],
+ "pacing": {
+  "cuts_per_10s": 5.2,
+  "typical_seconds": 36,
+  "shot_seconds": 1.9,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Pop & Grafis",
+  "Pop & Graphic"
+ ],
+ "demo": true
+}

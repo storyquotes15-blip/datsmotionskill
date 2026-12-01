@@ -1,0 +1,28 @@
+{
+ "slug": "retro-object-collage",
+ "name": "Retro Object Collage",
+ "name_id": "Kolase Benda Retro",
+ "cat": "collage",
+ "palette": [
+  "#E7B43A",
+  "#2F8F83",
+  "#B3261E",
+  "#F2EFE6"
+ ],
+ "fonts": [
+  "Archivo Black",
+  "Anton",
+  "Gelasio"
+ ],
+ "pacing": {
+  "cuts_per_10s": 3.4,
+  "typical_seconds": 43,
+  "shot_seconds": 3.0,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Kolase & Kertas",
+  "Collage & Paper"
+ ],
+ "demo": true
+}

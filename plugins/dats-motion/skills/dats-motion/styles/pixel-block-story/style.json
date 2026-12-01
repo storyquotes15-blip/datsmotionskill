@@ -1,0 +1,27 @@
+{
+ "slug": "pixel-block-story",
+ "name": "Pixel Block Story",
+ "name_id": "Cerita Piksel Balok",
+ "cat": "pop",
+ "palette": [
+  "#1B1F14",
+  "#6BBF3A",
+  "#C1272D",
+  "#F2C14E"
+ ],
+ "fonts": [
+  "Anonymous Pro",
+  "Archivo Black"
+ ],
+ "pacing": {
+  "cuts_per_10s": 2.3,
+  "typical_seconds": 39,
+  "shot_seconds": 4.3,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Pop & Grafis",
+  "Pop & Graphic"
+ ],
+ "demo": false
+}

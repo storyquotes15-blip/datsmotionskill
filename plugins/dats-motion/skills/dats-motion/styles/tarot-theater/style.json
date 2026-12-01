@@ -1,0 +1,27 @@
+{
+ "slug": "tarot-theater",
+ "name": "Tarot Theater",
+ "name_id": "Teater Tarot",
+ "cat": "collage",
+ "palette": [
+  "#7A1220",
+  "#0F1A3D",
+  "#E8D9B0",
+  "#2F7D4A"
+ ],
+ "fonts": [
+  "Gelasio",
+  "Anton"
+ ],
+ "pacing": {
+  "cuts_per_10s": 1.5,
+  "typical_seconds": 33,
+  "shot_seconds": 6.7,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Kolase & Kertas",
+  "Collage & Paper"
+ ],
+ "demo": false
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "cutting-mat-tutorial",
+ "name": "Cutting Mat Tutorial",
+ "name_id": "Tutorial Alas Potong",
+ "cat": "screen",
+ "palette": [
+  "#1E5E46",
+  "#0F0F0F",
+  "#FFFFFF",
+  "#E53935"
+ ],
+ "fonts": [
+  "Anton",
+  "Inter"
+ ],
+ "pacing": {
+  "cuts_per_10s": 1.9,
+  "typical_seconds": 82,
+  "shot_seconds": 5.1,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Layar & Tutorial",
+  "Screen & Tutorial"
+ ],
+ "demo": false
+}

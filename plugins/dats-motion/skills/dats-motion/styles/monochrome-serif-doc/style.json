@@ -1,0 +1,27 @@
+{
+ "slug": "monochrome-serif-doc",
+ "name": "Monochrome Serif Doc",
+ "name_id": "Dokumenter Serif Monokrom",
+ "cat": "history",
+ "palette": [
+  "#111111",
+  "#EDE8DD",
+  "#9A9A9A",
+  "#E8D7A6"
+ ],
+ "fonts": [
+  "Crimson Text",
+  "Inter"
+ ],
+ "pacing": {
+  "cuts_per_10s": 3.3,
+  "typical_seconds": 35,
+  "shot_seconds": 3.0,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Sejarah & Dokumenter",
+  "History & Documentary"
+ ],
+ "demo": false
+}

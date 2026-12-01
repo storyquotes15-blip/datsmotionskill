@@ -1,0 +1,28 @@
+{
+ "slug": "tactile-paper-collage",
+ "name": "Tactile Paper Collage",
+ "name_id": "Kolase Kertas Nyata",
+ "cat": "collage",
+ "palette": [
+  "#2B2B2B",
+  "#EDE6D6",
+  "#F4D03F",
+  "#2E8B7A"
+ ],
+ "fonts": [
+  "Gelasio",
+  "Comic Relief",
+  "Inter"
+ ],
+ "pacing": {
+  "cuts_per_10s": 4.5,
+  "typical_seconds": 26,
+  "shot_seconds": 2.2,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Kolase & Kertas",
+  "Collage & Paper"
+ ],
+ "demo": false
+}

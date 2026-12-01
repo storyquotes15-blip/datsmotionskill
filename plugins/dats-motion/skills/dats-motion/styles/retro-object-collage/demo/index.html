@@ -1,0 +1,24 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>retro-object-collage demo</title>
+<link rel="stylesheet" href="../../../kit/base.css"><style></style></head>
+<body data-w="1080" data-h="1920" data-dur="8.0">
+
+<section class="scene bg-sky" data-win="0 2.8">
+ <div class="abs" style="left:-80px;top:300px;width:1240px;height:300px;background:radial-gradient(ellipse at 30% 50%,#fff 0 30%,transparent 60%),radial-gradient(ellipse at 75% 40%,#fff 0 25%,transparent 55%);opacity:.9" data-in="driftX 0 2.8 linear" data-vars="--mx:-120px"></div>
+ <div class="center"><div class="heavy" data-in="slam .2 .5" style="font-size:150px;color:#d7261e;text-shadow:0 10px 0 #7a0f0b,0 24px 40px rgba(0,0,0,.3)">1989</div>
+ <div class="heavy" data-in="fadeUp .6 .4" style="font-size:54px;color:#fff;margin-top:20px;text-shadow:0 4px 12px rgba(0,0,0,.3)">TOKO KECIL DI SUDUT PASAR</div></div>
+</section>
+<section class="scene" data-win="2.8 5.4" style="background:#2f8f83">
+ <div class="center"><div class="gameboy" data-in="bounceIn 2.9 .5"><div class="screen" id="gb">&gt;</div>
+ <div style="margin-top:60px;display:flex;justify-content:space-between;align-items:center"><div style="width:120px;height:120px;background:linear-gradient(#333,#333) 50% 0/40px 100% no-repeat,linear-gradient(#333,#333) 0 50%/100% 40px no-repeat"></div><div style="display:flex;gap:20px"><i style="width:70px;height:70px;border-radius:50%;background:#8a1538;display:block"></i><i style="width:70px;height:70px;border-radius:50%;background:#8a1538;display:block;margin-top:-40px"></i></div></div></div></div>
+</section>
+<section class="scene" data-win="5.4 8" style="background:#e7b43a">
+ <div class="center"><div class="heavy" style="font-size:110px;color:#111;line-height:.95"><div data-in="slam 5.5 .4">DARI 1</div><div data-in="slam 5.9 .4">RAK</div><div data-in="slam 6.3 .4" style="color:#b3261e">JADI 300</div><div data-in="slam 6.7 .4">CABANG</div></div></div>
+ <div class="abs" style="left:0;right:0;bottom:0;height:300px;background:repeating-conic-gradient(#c62828 0 25%,#fff 0 50%) 0 0/120px 120px;transform:perspective(600px) rotateX(55deg);transform-origin:bottom" data-in="slideUp 5.5 .5"></div>
+</section>
+<svg class="cursor" id="cursor" viewBox="0 0 28 35" style="display:none"><path d="M2 2 L2 28 L9 21.5 L13.5 32 L18 30 L13.5 20 L23 20 Z" fill="#fff" stroke="#111" stroke-width="2" stroke-linejoin="round"/></svg>
+<script src="../../../kit/engine.js"></script>
+<script>
+const {$,$$,clamp,ease,range,lerp}=Film;
+
+Film.on(t=>{ if(t>=2.8&&t<5.4){ const s='> MISI: BUKA TOKO\n> MODAL: 2 JUTA\n> NYAWA: 1'; $('#gb').innerText=s.slice(0,Math.floor(clamp((t-3.3)/1.6)*s.length)); } });
+</script></body></html>

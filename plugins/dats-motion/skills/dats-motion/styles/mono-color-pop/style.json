@@ -1,0 +1,27 @@
+{
+ "slug": "mono-color-pop",
+ "name": "Mono Color Pop",
+ "name_id": "Hitam-Putih Satu Warna",
+ "cat": "type",
+ "palette": [
+  "#1A1A1A",
+  "#E6E6E6",
+  "#E02424",
+  "#1E7BFF"
+ ],
+ "fonts": [
+  "Inter",
+  "Inter Display"
+ ],
+ "pacing": {
+  "cuts_per_10s": 1.8,
+  "typical_seconds": 42,
+  "shot_seconds": 5.6,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Tipografi & Minimal",
+  "Type & Minimal"
+ ],
+ "demo": false
+}

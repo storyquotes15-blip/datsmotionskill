@@ -1,0 +1,27 @@
+{
+ "slug": "engraving-surreal",
+ "name": "Engraving Surreal",
+ "name_id": "Gravir Surreal",
+ "cat": "collage",
+ "palette": [
+  "#EDEDED",
+  "#111111",
+  "#7A7A7A",
+  "#FFFFFF"
+ ],
+ "fonts": [
+  "Gelasio",
+  "Anton"
+ ],
+ "pacing": {
+  "cuts_per_10s": 5.6,
+  "typical_seconds": 30,
+  "shot_seconds": 1.8,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Kolase & Kertas",
+  "Collage & Paper"
+ ],
+ "demo": false
+}

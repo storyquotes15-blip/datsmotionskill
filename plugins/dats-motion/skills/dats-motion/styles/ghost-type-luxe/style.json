@@ -1,0 +1,27 @@
+{
+ "slug": "ghost-type-luxe",
+ "name": "Ghost Type Luxe",
+ "name_id": "Huruf Hantu Mewah",
+ "cat": "type",
+ "palette": [
+  "#0A0A0A",
+  "#F2F2F0",
+  "#8C8C8C",
+  "#C9B48A"
+ ],
+ "fonts": [
+  "Inter Display",
+  "Crimson Text"
+ ],
+ "pacing": {
+  "cuts_per_10s": 3.9,
+  "typical_seconds": 37,
+  "shot_seconds": 2.6,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Tipografi & Minimal",
+  "Type & Minimal"
+ ],
+ "demo": false
+}

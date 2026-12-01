@@ -1,0 +1,30 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>wallpaper-screencast demo</title>
+<link rel="stylesheet" href="../../../kit/base.css"><style></style></head>
+<body data-w="1080" data-h="1920" data-dur="8.0">
+
+<section class="scene" data-win="0 8">
+ <div class="fill" style="background:linear-gradient(#7bb4e8 0%,#cfe5f7 38%,#9cc27a 62%,#5d8f3e 100%)" data-in="zoomSlow 0 8 linear"></div>
+ <div class="abs" style="left:0;right:0;top:560px;height:260px;background:linear-gradient(170deg,transparent 40%,#6f8fa8 41%,#4e6d86 60%,transparent 61%),linear-gradient(195deg,transparent 45%,#8aa5bb 46%,#5b7a93 62%,transparent 63%)"></div>
+ <div class="abs" style="left:0;right:0;bottom:0;height:520px;background:radial-gradient(circle at 20% 60%,#f2c9e0 0 2%,transparent 3%) 0 0/90px 70px,radial-gradient(circle at 60% 30%,#fff6a8 0 2%,transparent 3%) 0 0/70px 60px"></div>
+ <div class="abs window" data-in="cardUp .3 .6" data-out="outUp 3.7 .35" style="left:70px;top:620px;width:940px;height:520px">
+  <div class="tb"><i></i><i></i><i></i><span style="margin-left:16px;color:#999;font-size:22px">Agent · Video</span></div>
+  <div style="padding:40px"><div class="prompt dark"><span id="pt" data-type style="flex:1">Rapikan klipku jadi video 30 detik dengan musik</span><span class="caret"></span></div>
+  <div style="margin-top:34px;font-size:26px;color:#8b8b8f;line-height:1.7" data-in="fadeIn 2.6 .3">✓ Menganalisis 12 klip<br>✓ Memotong jeda<br>◌ Menyusun timeline…</div></div>
+ </div>
+ <div class="abs window" data-in="cardUp 4.0 .6" style="left:40px;top:560px;width:1000px;height:640px">
+  <div class="tb"><i></i><i></i><i></i><span style="margin-left:16px;color:#999;font-size:22px">Timeline</span></div>
+  <div style="position:relative;height:560px;padding:30px">
+   <div style="height:250px;border-radius:14px;background:linear-gradient(135deg,#f6a24a,#d9493c);margin-bottom:30px"></div>
+   <div class="abs" data-in="wipeR 4.50 .4" style="left:30px;top:330px;width:300px;height:46px;border-radius:10px;background:#8B5CF6"></div><div class="abs" data-in="wipeR 4.65 .4" style="left:340px;top:330px;width:260px;height:46px;border-radius:10px;background:#8B5CF6"></div><div class="abs" data-in="wipeR 4.80 .4" style="left:610px;top:330px;width:330px;height:46px;border-radius:10px;background:#8B5CF6"></div><div class="abs" data-in="wipeR 4.95 .4" style="left:30px;top:392px;width:520px;height:46px;border-radius:10px;background:#22C55E"></div><div class="abs" data-in="wipeR 5.10 .4" style="left:560px;top:392px;width:380px;height:46px;border-radius:10px;background:#22C55E"></div><div class="abs" data-in="wipeR 5.25 .4" style="left:30px;top:454px;width:910px;height:46px;border-radius:10px;background:#F59E0B"></div>
+   <div class="abs" id="ph" style="top:310px;width:4px;height:200px;background:#fff;box-shadow:0 0 10px #fff"></div>
+  </div></div>
+ <div class="abs" style="left:0;right:0;top:250px;text-align:center"><div class="kin" data-kin=".1 .1 fadeUp .4" style="font-size:72px;font-weight:700;color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.3)">Satu kalimat.</div>
+ <div class="kin" data-kin="4.1 .1 fadeUp .4" style="font-size:72px;font-weight:700;color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.3)">Satu video jadi.</div></div>
+</section>
+<svg class="cursor" id="cursor" viewBox="0 0 28 35" style="display:none"><path d="M2 2 L2 28 L9 21.5 L13.5 32 L18 30 L13.5 20 L23 20 Z" fill="#fff" stroke="#111" stroke-width="2" stroke-linejoin="round"/></svg>
+<script src="../../../kit/engine.js"></script>
+<script>
+const {$,$$,clamp,ease,range,lerp}=Film;
+
+Film.on(t=>{ if(t<4) Film.type($('#pt'),t,.9,2.4); $('#ph').style.left=(30+clamp((t-5.4)/2.4)*910)+'px'; });
+</script></body></html>

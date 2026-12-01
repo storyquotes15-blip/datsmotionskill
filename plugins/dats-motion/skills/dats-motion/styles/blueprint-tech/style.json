@@ -1,0 +1,27 @@
+{
+ "slug": "blueprint-tech",
+ "name": "Blueprint Tech",
+ "name_id": "Cetak Biru Teknis",
+ "cat": "product",
+ "palette": [
+  "#0D2A4A",
+  "#1F4E8C",
+  "#FFFFFF",
+  "#E03C31"
+ ],
+ "fonts": [
+  "Anton",
+  "Anonymous Pro"
+ ],
+ "pacing": {
+  "cuts_per_10s": 6.9,
+  "typical_seconds": 54,
+  "shot_seconds": 1.4,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Produk & SaaS",
+  "Product & SaaS"
+ ],
+ "demo": false
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "label-box-cutout",
+ "name": "Label Box Cutout",
+ "name_id": "Cutout Kotak Label",
+ "cat": "pop",
+ "palette": [
+  "#FFFFFF",
+  "#D7261E",
+  "#1E6FD9",
+  "#1DB954"
+ ],
+ "fonts": [
+  "Archivo Black",
+  "Inter"
+ ],
+ "pacing": {
+  "cuts_per_10s": 3.6,
+  "typical_seconds": 49,
+  "shot_seconds": 2.8,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Pop & Grafis",
+  "Pop & Graphic"
+ ],
+ "demo": false
+}

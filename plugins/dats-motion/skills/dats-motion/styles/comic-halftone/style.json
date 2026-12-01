@@ -1,0 +1,27 @@
+{
+ "slug": "comic-halftone",
+ "name": "Comic Halftone",
+ "name_id": "Komik Halftone",
+ "cat": "collage",
+ "palette": [
+  "#0E0E0E",
+  "#E21B23",
+  "#F5F5F5",
+  "#1E5BD8"
+ ],
+ "fonts": [
+  "Anton",
+  "Archivo Black"
+ ],
+ "pacing": {
+  "cuts_per_10s": 2.7,
+  "typical_seconds": 22,
+  "shot_seconds": 3.7,
+  "ref_aspect": "1:1"
+ },
+ "category": [
+  "Kolase & Kertas",
+  "Collage & Paper"
+ ],
+ "demo": false
+}

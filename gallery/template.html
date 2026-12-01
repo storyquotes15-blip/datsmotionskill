@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>datskillmotion — __N__ gaya video motion graphic dari kode</title>
+<meta name="description" content="Pilih gaya, ceritakan idemu, Claude membuat videonya sepenuhnya dengan kode.">
+<style>
+@font-face{font-family:'Anton';src:url(../plugins/dats-motion/skills/dats-motion/fonts/anton/Anton-Regular.ttf)}
+@font-face{font-family:'InterD';src:url(../plugins/dats-motion/skills/dats-motion/fonts/inter/InterDisplay-Regular.otf);font-weight:400}
+@font-face{font-family:'InterD';src:url(../plugins/dats-motion/skills/dats-motion/fonts/inter/InterDisplay-Bold.otf);font-weight:700}
+@font-face{font-family:'Mono';src:url(../plugins/dats-motion/skills/dats-motion/fonts/anonymouspro/AnonymousPro-Regular.ttf)}
+:root{--bg:#151515;--bg2:#1d1c1b;--line:#2c2a28;--fg:#f4efe9;--mute:#9b948c;--a1:#FF4141;--a2:#FFB143;--or:#FF851A}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font-family:'InterD',Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1320px;margin:0 auto;padding:0 28px}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(21,21,21,.92);backdrop-filter:blur(10px);z-index:5}
+header .wrap{display:flex;align-items:center;gap:18px;height:64px}
+.logo{font-family:'Anton';font-size:26px;letter-spacing:.02em;text-transform:lowercase}
+.logo b{background:linear-gradient(90deg,var(--a1),var(--a2));-webkit-background-clip:text;color:transparent;font-weight:400}
+header nav{margin-left:auto;display:flex;gap:22px;font-size:15px;color:var(--mute)}
+header nav a{text-decoration:none}header nav a:hover{color:var(--fg)}
+.hero{padding:90px 0 60px;display:grid;grid-template-columns:1.3fr 1fr;gap:50px;align-items:end}
+.hero h1{font-family:'Anton';font-weight:400;font-size:clamp(56px,8vw,118px);line-height:.92;text-transform:uppercase;letter-spacing:-.005em}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--a1),var(--a2));-webkit-background-clip:text;color:transparent}
+.hero p{font-size:20px;line-height:1.55;color:#cfc8bf;max-width:520px}
+.stats{display:flex;gap:34px;margin-top:28px;font-family:'Mono';font-size:14px;color:var(--mute);letter-spacing:.08em;text-transform:uppercase}
+.stats b{display:block;font-family:'Anton';font-size:40px;color:var(--fg);letter-spacing:0;font-weight:400}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:10px 0 60px}
+.step{border:1px solid var(--line);border-radius:18px;padding:24px;background:var(--bg2)}
+.step .n{font-family:'Mono';color:var(--or);font-size:14px;letter-spacing:.12em}
+.step h3{font-size:22px;margin:10px 0 8px}.step p{color:var(--mute);line-height:1.5;font-size:15px}
+.bar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:26px;position:sticky;top:64px;background:var(--bg);padding:14px 0;z-index:4}
+.chip{border:1px solid var(--line);background:transparent;color:var(--mute);padding:10px 16px;border-radius:999px;font:inherit;font-size:14px;cursor:pointer}
+.chip.on{background:var(--fg);color:#111;border-color:var(--fg)}
+.search{margin-left:auto;background:var(--bg2);border:1px solid var(--line);border-radius:999px;color:var(--fg);padding:11px 18px;font:inherit;font-size:14px;width:260px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px;padding-bottom:80px}
+.card{cursor:pointer;border-radius:18px;overflow:hidden;background:var(--bg2);border:1px solid var(--line);transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);border-color:#4a4641}
+.thumb{aspect-ratio:9/16;position:relative;overflow:hidden;background:#222}
+.thumb img,.thumb video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.thumb video{opacity:0;transition:opacity .2s}.card:hover .thumb video{opacity:1}
+.sw{position:absolute;inset:0;display:flex;flex-direction:column}
+.sw i{flex:1}.sw span{position:absolute;inset:auto 14px 14px;font-family:'Anton';font-size:30px;line-height:.95;text-transform:uppercase;color:#fff;mix-blend-mode:difference}
+.badge{position:absolute;top:10px;left:10px;font-family:'Mono';font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:5px 9px;border-radius:999px;background:rgba(0,0,0,.65);color:#ddd}
+.badge.live{background:linear-gradient(90deg,var(--a1),var(--a2));color:#111}
+.meta{padding:14px 14px 16px}.meta h4{font-size:16px}.meta small{display:block;color:var(--mute);font-size:13px;margin-top:3px}
+.install{border-top:1px solid var(--line);padding:70px 0}
+.install h2{font-family:'Anton';font-weight:400;font-size:54px;text-transform:uppercase;margin-bottom:24px}
+pre{background:#0e0e0e;border:1px solid var(--line);border-radius:14px;padding:20px 22px;font-family:'Mono';font-size:15px;line-height:1.7;color:#e9e2d8;overflow:auto;position:relative;margin-bottom:14px}
+.copy{position:absolute;top:12px;right:12px;border:1px solid var(--line);background:#1b1b1b;color:var(--mute);border-radius:8px;padding:6px 10px;font:inherit;font-size:12px;cursor:pointer}
+footer{border-top:1px solid var(--line);padding:30px 0 50px;color:var(--mute);font-size:14px}
+dialog{border:0;padding:0;background:transparent;max-width:min(1100px,94vw);width:100%;margin:auto;color:var(--fg)}
+dialog::backdrop{background:rgba(0,0,0,.8);backdrop-filter:blur(4px)}
+.modal{display:grid;grid-template-columns:340px 1fr;background:var(--bg2);border:1px solid var(--line);border-radius:22px;overflow:hidden;max-height:90vh}
+.modal .vid{background:#000;aspect-ratio:9/16;position:relative}.modal .vid video,.modal .vid img{width:100%;height:100%;object-fit:cover;display:block}
+.modal .doc{padding:30px 34px;overflow:auto}
+.doc h2{font-family:'Anton';font-weight:400;font-size:44px;text-transform:uppercase;line-height:1}.doc .en{color:var(--mute);margin:6px 0 18px}
+.doc h3{font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:var(--or);margin:22px 0 8px;font-family:'Mono'}
+.doc p,.doc li{color:#d8d1c8;line-height:1.6;font-size:15px}.doc ul{padding-left:20px}
+.doc code{font-family:'Mono';background:#0f0f0f;border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:13px}
+.pal{display:flex;gap:6px;margin:10px 0}.pal i{width:34px;height:34px;border-radius:8px;border:1px solid rgba(255,255,255,.1)}
+.x{position:absolute;top:14px;right:16px;background:none;border:0;color:var(--mute);font-size:28px;cursor:pointer}
+@media(max-width:820px){.hero,.steps{grid-template-columns:1fr}.modal{grid-template-columns:1fr}.modal .vid{max-height:60vh;aspect-ratio:auto}.search{width:100%;margin:0}}
+</style></head><body>
+<header><div class="wrap"><div class="logo">dat<b>skill</b>motion</div><nav><a href="#gaya">Gaya</a><a href="#pasang">Pasang</a><a href="https://github.com" id="gh">GitHub</a></nav></div></header>
+<main class="wrap">
+<section class="hero">
+ <div><h1>__N__ gaya video.<br><em>Nol kamera.</em></h1></div>
+ <div><p>Pilih gaya, ceritakan idemu, dan Claude menggarap videonya sepenuhnya dengan kode: teks kinetik, kolase, UI, montase, backsound, sampai voiceover yang sinkron per kata.</p>
+ <div class="stats"><div><b>__N__</b>gaya</div><div><b>__NDEMO__</b>contoh siap</div><div><b>9:16</b>& 16:9</div></div></div>
+</section>
+<section class="steps">
+ <div class="step"><div class="n">01 · PILIH</div><h3>Pilih gaya</h3><p>Telusuri galeri, putar contohnya, baca panduannya.</p></div>
+ <div class="step"><div class="n">02 · MINTA</div><h3>Satu kalimat</h3><p>"Buatkan video 30 detik gaya Pop Sinar Matahari tentang toko kopi saya."</p></div>
+ <div class="step"><div class="n">03 · JADI</div><h3>MP4 siap unggah</h3><p>Claude menulis naskah, membangun adegan, merender, dan memasang suara.</p></div>
+</section>
+<div class="bar" id="gaya"><button class="chip on" data-c="">Semua</button><span id="chips"></span><input class="search" id="q" placeholder="Cari gaya, misalnya: sejarah, SaaS, kertas…"></div>
+<section class="grid" id="grid"></section>
+<section class="install" id="pasang">
+ <h2>Pasang di Claude Code</h2>
+ <pre><button class="copy">Salin</button>claude plugin marketplace add <span class="u">storyquotes15-blip</span>/datsmotionskill
+claude plugin install dats-motion@datskillmotion</pre>
+ <p style="color:var(--mute);margin:6px 0 18px">Lalu cukup minta dalam satu kalimat, atau ketik <code style="font-family:Mono">/dats-motion:dats-motion</code> untuk dipandu.</p>
+ <pre><button class="copy">Salin</button>Buatkan video 35 detik gaya Berkas Kasus Kriminal tentang misteri hilangnya kereta di kota saya. Voiceover saya rekam sendiri.</pre>
+</section>
+</main>
+<footer><div class="wrap">datskillmotion · kode MIT · semua gaya dan panduan ditulis ulang dari pengamatan, tanpa memakai materi kreator lain.</div></footer>
+<dialog id="dlg"><div class="modal" style="position:relative"><div class="vid" id="mv"></div><div class="doc" id="md"></div><button class="x" onclick="dlg.close()">×</button></div></dialog>
+<script>
+const S=__DATA__, C=__CATS__;
+const grid=document.getElementById('grid'), chips=document.getElementById('chips'), q=document.getElementById('q'), dlg=document.getElementById('dlg');
+let cat='';
+C.forEach(([c,n])=>{const b=document.createElement('button');b.className='chip';b.dataset.c=c;b.textContent=n[0];chips.appendChild(b)});
+document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{cat=b.dataset.c;document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===b));draw()});
+q.oninput=draw;
+function thumb(s){
+ if(s.poster) return `<img src="${s.poster}" alt="" loading="lazy">${s.video?`<video src="${s.video}" muted loop playsinline preload="none"></video>`:''}`;
+ return `<div class="sw">${s.palette.map(c=>`<i style="background:${c}"></i>`).join('')}<span>${s.name_id}</span></div>`;
+}
+function draw(){
+ const k=q.value.toLowerCase();
+ grid.innerHTML=S.filter(s=>(!cat||s.cat===cat)&&(!k||(s.name+s.name_id+s.slug+s.category.join(' ')+s.doc).toLowerCase().includes(k))).map(s=>`
+ <article class="card" data-s="${s.slug}"><div class="thumb">${thumb(s)}<span class="badge ${s.video?'live':''}">${s.video?'▶ contoh':'menyusul'}</span></div>
+ <div class="meta"><h4>${s.name_id}</h4><small>${s.name} · ${s.category[0]}</small></div></article>`).join('');
+ grid.querySelectorAll('.card').forEach(c=>{const v=c.querySelector('video');
+  if(v){c.onmouseenter=()=>{v.play().catch(()=>{})};c.onmouseleave=()=>{v.pause();v.currentTime=0}}
+  c.onclick=()=>open(S.find(s=>s.slug===c.dataset.s))});
+}
+function open(s){
+ document.getElementById('mv').innerHTML=s.video?`<video src="${s.video}" autoplay muted loop playsinline controls></video>`:(s.poster?`<img src="${s.poster}">`:`<div class="sw">${s.palette.map(c=>`<i style="background:${c}"></i>`).join('')}<span>${s.name_id}</span></div>`);
+ document.getElementById('md').innerHTML=`<h2>${s.name_id}</h2><div class="en">${s.name} · <code>${s.slug}</code></div>
+ <div class="pal">${s.palette.map(c=>`<i title="${c}" style="background:${c}"></i>`).join('')}</div>${s.doc}
+ <h3>Minta ke Claude</h3><pre><button class="copy">Salin</button>Buatkan video 30 detik gaya ${s.name_id} tentang …</pre>`;
+ bindCopy(); dlg.showModal();
+}
+function bindCopy(){document.querySelectorAll('.copy').forEach(b=>b.onclick=e=>{e.stopPropagation();navigator.clipboard.writeText(b.parentElement.innerText.replace(/^Salin\n?/,'').trim());b.textContent='Tersalin';setTimeout(()=>b.textContent='Salin',1200)})}
+draw();bindCopy();
+</script></body></html>

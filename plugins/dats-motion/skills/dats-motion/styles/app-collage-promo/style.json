@@ -1,0 +1,27 @@
+{
+ "slug": "app-collage-promo",
+ "name": "App Collage Promo",
+ "name_id": "Promo Kolase Aplikasi",
+ "cat": "product",
+ "palette": [
+  "#FFFFFF",
+  "#5B3BFF",
+  "#B7F36B",
+  "#1A1A1A"
+ ],
+ "fonts": [
+  "Inter",
+  "Crimson Text"
+ ],
+ "pacing": {
+  "cuts_per_10s": 0.3,
+  "typical_seconds": 33,
+  "shot_seconds": "one-take",
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Produk & SaaS",
+  "Product & SaaS"
+ ],
+ "demo": false
+}

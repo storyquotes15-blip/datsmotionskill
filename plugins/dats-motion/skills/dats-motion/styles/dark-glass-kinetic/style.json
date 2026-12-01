@@ -1,0 +1,27 @@
+{
+ "slug": "dark-glass-kinetic",
+ "name": "Dark Glass Kinetic",
+ "name_id": "Kaca Gelap Kinetik",
+ "cat": "type",
+ "palette": [
+  "#03110C",
+  "#0B3B2C",
+  "#2EE59D",
+  "#E9F5EF"
+ ],
+ "fonts": [
+  "Anton",
+  "Inter Display"
+ ],
+ "pacing": {
+  "cuts_per_10s": 3.3,
+  "typical_seconds": 29,
+  "shot_seconds": 3.0,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Tipografi & Minimal",
+  "Type & Minimal"
+ ],
+ "demo": false
+}

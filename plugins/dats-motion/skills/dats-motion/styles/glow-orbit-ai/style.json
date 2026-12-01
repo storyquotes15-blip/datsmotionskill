@@ -1,0 +1,27 @@
+{
+ "slug": "glow-orbit-ai",
+ "name": "Glow Orbit AI",
+ "name_id": "AI Orbit Bercahaya",
+ "cat": "product",
+ "palette": [
+  "#020617",
+  "#1E3A8A",
+  "#93C5FD",
+  "#F0ABFC"
+ ],
+ "fonts": [
+  "Inter Display",
+  "Inter"
+ ],
+ "pacing": {
+  "cuts_per_10s": 0.4,
+  "typical_seconds": 28,
+  "shot_seconds": 20.0,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Produk & SaaS",
+  "Product & SaaS"
+ ],
+ "demo": false
+}

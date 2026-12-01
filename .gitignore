@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+films/
+**/frames/
+**/out/
+**/clips/
+*.tmp.mp4

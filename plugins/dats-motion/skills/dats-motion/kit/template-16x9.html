@@ -1,0 +1,30 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>dats-motion film</title>
+<link rel="stylesheet" href="kit/base.css">
+<style>
+/* film palette — replace with the style's palette */
+:root{--bg:#0b0b0b;--fg:#f4f4f2;--accent:#3be36b}
+</style></head>
+<body data-w="1920" data-h="1080">
+
+<!-- SHOT 1 · hook (0-2.6 s) -->
+<section class="scene" data-win="0 2.7" style="background:var(--bg);color:var(--fg)">
+  <div class="center"><div class="cond" data-in="slam .1 .45" style="font-size:110px">HOOK DI SINI</div></div>
+</section>
+
+<!-- SHOT 2 · setup (2.6-5.4 s) -->
+<section class="scene" data-win="2.6 5.5" data-in="sceneIn 2.6 .4" style="background:var(--fg);color:var(--bg)">
+  <div class="center"><div class="kin" data-kin="2.8 .1 fadeUp .45" style="font-size:72px;font-weight:700">Satu kalimat per layar.</div></div>
+</section>
+
+<!-- SHOT 3 · CTA (5.4-8 s) -->
+<section class="scene" data-win="5.4 8" data-in="sceneIn 5.4 .4" style="background:var(--bg);color:var(--fg)">
+  <div class="center"><div class="pill" data-in="popIn 5.6 .4" style="background:var(--accent);color:#111">Ajakan bertindak</div></div>
+</section>
+
+<svg class="cursor" id="cursor" viewBox="0 0 28 35" style="display:none"><path d="M2 2 L2 28 L9 21.5 L13.5 32 L18 30 L13.5 20 L23 20 Z" fill="#fff" stroke="#111" stroke-width="2" stroke-linejoin="round"/></svg>
+<script src="kit/engine.js"></script>
+<script>
+const {$,$$,clamp,ease,range,lerp}=Film;
+// Film.on(t => { … per-frame logic … });
+</script>
+</body></html>

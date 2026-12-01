@@ -1,0 +1,28 @@
+{
+ "slug": "case-file-true-crime",
+ "name": "Case File True Crime",
+ "name_id": "Berkas Kasus Kriminal",
+ "cat": "history",
+ "palette": [
+  "#0C0C0C",
+  "#3B2B1E",
+  "#C8102E",
+  "#E6DCC8"
+ ],
+ "fonts": [
+  "Archivo Black",
+  "Anonymous Pro",
+  "Gelasio"
+ ],
+ "pacing": {
+  "cuts_per_10s": 1.2,
+  "typical_seconds": 43,
+  "shot_seconds": 8.3,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Sejarah & Dokumenter",
+  "History & Documentary"
+ ],
+ "demo": true
+}

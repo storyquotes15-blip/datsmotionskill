@@ -1,0 +1,27 @@
+{
+ "slug": "bobblehead-history",
+ "name": "Bobblehead History",
+ "name_id": "Sejarah Karikatur",
+ "cat": "history",
+ "palette": [
+  "#5B1010",
+  "#1A1410",
+  "#E8C79A",
+  "#F07F1E"
+ ],
+ "fonts": [
+  "Gelasio",
+  "Anton"
+ ],
+ "pacing": {
+  "cuts_per_10s": 2.3,
+  "typical_seconds": 40,
+  "shot_seconds": 4.3,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Sejarah & Dokumenter",
+  "History & Documentary"
+ ],
+ "demo": false
+}

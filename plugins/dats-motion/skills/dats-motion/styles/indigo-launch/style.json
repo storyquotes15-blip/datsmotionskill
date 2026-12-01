@@ -1,0 +1,27 @@
+{
+ "slug": "indigo-launch",
+ "name": "Indigo Launch",
+ "name_id": "Peluncuran Indigo",
+ "cat": "product",
+ "palette": [
+  "#07061A",
+  "#5B4BFF",
+  "#E9E8FF",
+  "#B5163F"
+ ],
+ "fonts": [
+  "Inter Display",
+  "Inter"
+ ],
+ "pacing": {
+  "cuts_per_10s": 0.6,
+  "typical_seconds": 31,
+  "shot_seconds": 16.7,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Produk & SaaS",
+  "Product & SaaS"
+ ],
+ "demo": false
+}

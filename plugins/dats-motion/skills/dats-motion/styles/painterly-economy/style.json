@@ -1,0 +1,27 @@
+{
+ "slug": "painterly-economy",
+ "name": "Painterly Economy",
+ "name_id": "Ekonomi Lukisan",
+ "cat": "history",
+ "palette": [
+  "#4A3A28",
+  "#E8B34A",
+  "#9E1B1B",
+  "#F3E3C3"
+ ],
+ "fonts": [
+  "Archivo Black",
+  "Gelasio"
+ ],
+ "pacing": {
+  "cuts_per_10s": 2.6,
+  "typical_seconds": 39,
+  "shot_seconds": 3.8,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Sejarah & Dokumenter",
+  "History & Documentary"
+ ],
+ "demo": false
+}

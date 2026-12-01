@@ -1,0 +1,28 @@
+{
+ "slug": "editorial-paper-mix",
+ "name": "Editorial Paper Mix",
+ "name_id": "Campuran Kertas Editorial",
+ "cat": "collage",
+ "palette": [
+  "#F1ECE2",
+  "#1B1B1B",
+  "#C62828",
+  "#FFD54F"
+ ],
+ "fonts": [
+  "Crimson Text",
+  "Inter",
+  "Archivo Black"
+ ],
+ "pacing": {
+  "cuts_per_10s": 2.9,
+  "typical_seconds": 41,
+  "shot_seconds": 3.4,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Kolase & Kertas",
+  "Collage & Paper"
+ ],
+ "demo": false
+}

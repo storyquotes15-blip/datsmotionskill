@@ -1,0 +1,27 @@
+{
+ "slug": "creator-overlay",
+ "name": "Creator Overlay",
+ "name_id": "Kreator dengan Overlay",
+ "cat": "creator",
+ "palette": [
+  "#0A0A0A",
+  "#7B2CF5",
+  "#3BE36B",
+  "#FFFFFF"
+ ],
+ "fonts": [
+  "Archivo Black",
+  "Inter"
+ ],
+ "pacing": {
+  "cuts_per_10s": 3.2,
+  "typical_seconds": 34,
+  "shot_seconds": 3.1,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Kreator & Sosial",
+  "Creator & Social"
+ ],
+ "demo": false
+}

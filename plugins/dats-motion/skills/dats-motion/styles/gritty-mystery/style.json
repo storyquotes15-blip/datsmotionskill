@@ -1,0 +1,27 @@
+{
+ "slug": "gritty-mystery",
+ "name": "Gritty Mystery",
+ "name_id": "Misteri Bertekstur",
+ "cat": "history",
+ "palette": [
+  "#1E2326",
+  "#5E6B70",
+  "#D6D2C4",
+  "#E8C547"
+ ],
+ "fonts": [
+  "Anton",
+  "Archivo Black"
+ ],
+ "pacing": {
+  "cuts_per_10s": 2.3,
+  "typical_seconds": 38,
+  "shot_seconds": 4.3,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Sejarah & Dokumenter",
+  "History & Documentary"
+ ],
+ "demo": false
+}

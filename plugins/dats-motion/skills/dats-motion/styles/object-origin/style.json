@@ -1,0 +1,28 @@
+{
+ "slug": "object-origin",
+ "name": "Object Origin Story",
+ "name_id": "Asal-Usul Benda",
+ "cat": "history",
+ "palette": [
+  "#1C1C1C",
+  "#F2F2F2",
+  "#D62828",
+  "#2A9D8F"
+ ],
+ "fonts": [
+  "Archivo Black",
+  "Gelasio",
+  "Inter"
+ ],
+ "pacing": {
+  "cuts_per_10s": 2.4,
+  "typical_seconds": 39,
+  "shot_seconds": 4.2,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Sejarah & Dokumenter",
+  "History & Documentary"
+ ],
+ "demo": false
+}

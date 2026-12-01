@@ -1,0 +1,14 @@
+{
+  "name": "datskillmotion",
+  "description": "48 gaya video motion graphic yang dibuat sepenuhnya dengan kode oleh Claude",
+  "owner": {
+    "name": "Fadly Dats"
+  },
+  "plugins": [
+    {
+      "name": "dats-motion",
+      "source": "./plugins/dats-motion",
+      "description": "Pilih satu dari 48 gaya (kinetik, kolase, pop, sejarah, SaaS, tutorial, kreator), ceritakan idemu, dan Claude membuat video 9:16/16:9 lengkap dengan backsound dan voiceover yang sinkron"
+    }
+  ]
+}

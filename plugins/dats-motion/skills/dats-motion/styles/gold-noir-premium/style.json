@@ -1,0 +1,27 @@
+{
+ "slug": "gold-noir-premium",
+ "name": "Gold Noir Premium",
+ "name_id": "Emas Hitam Premium",
+ "cat": "type",
+ "palette": [
+  "#050505",
+  "#D8B26A",
+  "#F7E7B5",
+  "#3A2A12"
+ ],
+ "fonts": [
+  "Crimson Text",
+  "Anton"
+ ],
+ "pacing": {
+  "cuts_per_10s": 4.1,
+  "typical_seconds": 22,
+  "shot_seconds": 2.4,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Tipografi & Minimal",
+  "Type & Minimal"
+ ],
+ "demo": false
+}

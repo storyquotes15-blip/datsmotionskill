@@ -1,0 +1,27 @@
+{
+ "slug": "wallpaper-screencast",
+ "name": "Wallpaper Screencast",
+ "name_id": "Rekam Layar Wallpaper",
+ "cat": "screen",
+ "palette": [
+  "#1A1A1A",
+  "#F5F5F7",
+  "#FF7A00",
+  "#8B5CF6"
+ ],
+ "fonts": [
+  "Inter Display",
+  "Inter"
+ ],
+ "pacing": {
+  "cuts_per_10s": 2.0,
+  "typical_seconds": 32,
+  "shot_seconds": 5.0,
+  "ref_aspect": "16:9"
+ },
+ "category": [
+  "Layar & Tutorial",
+  "Screen & Tutorial"
+ ],
+ "demo": true
+}

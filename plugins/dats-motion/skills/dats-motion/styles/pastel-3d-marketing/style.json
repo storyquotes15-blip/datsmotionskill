@@ -1,0 +1,27 @@
+{
+ "slug": "pastel-3d-marketing",
+ "name": "Pastel 3D Marketing",
+ "name_id": "Pemasaran 3D Pastel",
+ "cat": "pop",
+ "palette": [
+  "#F6E9F7",
+  "#E25BD6",
+  "#FFF06A",
+  "#2B2B2B"
+ ],
+ "fonts": [
+  "Anton",
+  "Inter"
+ ],
+ "pacing": {
+  "cuts_per_10s": 1.6,
+  "typical_seconds": 44,
+  "shot_seconds": 6.2,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Pop & Grafis",
+  "Pop & Graphic"
+ ],
+ "demo": false
+}

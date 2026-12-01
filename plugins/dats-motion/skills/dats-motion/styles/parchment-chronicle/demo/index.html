@@ -1,0 +1,32 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>parchment-chronicle demo</title>
+<link rel="stylesheet" href="../../../kit/base.css"><style></style></head>
+<body data-w="1080" data-h="1920" data-dur="8.0">
+
+<section class="scene bg-parchment" data-win="0 2.9">
+ <div class="fill grain"></div>
+ <div class="center"><div data-in="fadeIn .1 .5" style="width:760px;height:520px;background:linear-gradient(90deg,#e9dcb9 49.6%,#b49a68 50%,#e9dcb9 50.4%);box-shadow:0 30px 60px rgba(60,40,10,.5);border-radius:6px;display:flex;align-items:center;justify-content:space-around;font-family:'Gelasio',serif;color:#3b2a1a"><span style="font-size:120px" data-in="fadeIn .6 .6">18</span><span style="font-size:120px" data-in="fadeIn .9 .6">66</span></div>
+ <div class="serif" data-in="fadeUp 1.4 .6" style="font-size:58px;color:#3b2a1a;margin-top:50px;letter-spacing:.05em">SEBUAH BENGKEL KECIL</div></div>
+ <div class="vignette" style="background:radial-gradient(ellipse at center,transparent 45%,rgba(60,35,10,.75) 100%)"></div>
+</section>
+<section class="scene bg-parchment" data-win="2.9 5.6">
+ <svg class="abs" width="1080" height="1920" style="left:0;top:0"><g fill="none" stroke="#3b2a1a" stroke-width="5" stroke-linecap="round">
+  <path d="M540 560 C 420 560 380 700 430 800 C 470 880 470 930 470 990 L610 990 C 610 930 610 880 650 800 C 700 700 660 560 540 560 Z" stroke-dasharray="1400" style="--len:1400" data-in="draw 3.0 1.2"/>
+  <path d="M480 1030 H600 M490 1070 H590 M510 1110 H570" stroke-dasharray="200" style="--len:200" data-in="draw 4.0 .5"/>
+  <path d="M540 470 V400 M400 520 L350 470 M680 520 L730 470 M330 660 H260 M750 660 H820" stroke-dasharray="120" style="--len:120" data-in="draw 4.3 .5"/></g></svg>
+ <div class="abs serif" style="left:0;right:0;top:1250px;text-align:center;color:#8b1e1e;font-size:120px;font-style:italic" data-in="fadeUp 4.4 .6">Tiba-tiba…</div>
+ <div class="abs serif" style="left:0;right:0;top:1400px;text-align:center;color:#3b2a1a;font-size:60px" data-in="fadeUp 4.7 .6">semua orang memperhatikan.</div>
+ <div class="vignette" style="background:radial-gradient(ellipse at center,transparent 45%,rgba(60,35,10,.75) 100%)"></div>
+</section>
+<section class="scene bg-wood" data-win="5.6 8">
+ <div class="abs paper" style="left:150px;top:420px;width:780px;height:980px;background:#efe3c4;transform:rotate(-2deg)" data-in="dropIn 5.7 .5" data-vars="--r:-2deg">
+  <div class="serif" style="text-align:center;font-size:44px;letter-spacing:.2em;color:#3b2a1a">KORAN KOTA</div><div style="border-top:3px double #3b2a1a;margin:16px 0"></div>
+  <div class="serif" style="font-size:76px;font-weight:700;line-height:1.05;color:#1b140c">Lampu Ajaib dari Gang Sempit</div>
+  <div style="height:340px;margin-top:30px;background:repeating-linear-gradient(0deg,#cdbb93 0 3px,transparent 3px 9px)"></div></div>
+ <div class="abs" style="left:700px;top:330px;width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff8a8a,#8b1e1e)" data-in="bounceIn 6.2 .3"></div>
+</section>
+<svg class="cursor" id="cursor" viewBox="0 0 28 35" style="display:none"><path d="M2 2 L2 28 L9 21.5 L13.5 32 L18 30 L13.5 20 L23 20 Z" fill="#fff" stroke="#111" stroke-width="2" stroke-linejoin="round"/></svg>
+<script src="../../../kit/engine.js"></script>
+<script>
+const {$,$$,clamp,ease,range,lerp}=Film;
+
+</script></body></html>

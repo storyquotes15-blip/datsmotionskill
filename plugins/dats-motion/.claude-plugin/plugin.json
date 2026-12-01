@@ -1,0 +1,8 @@
+{
+  "name": "dats-motion",
+  "version": "1.0.0",
+  "description": "Motion-graphic videos made entirely in code in 48 styles, with a royalty-free backsound and a voiceover synced word by word.",
+  "author": { "name": "Fadly Dats" },
+  "license": "MIT",
+  "keywords": ["video", "motion-graphics", "reels", "tiktok", "shorts", "voiceover", "ffmpeg"]
+}

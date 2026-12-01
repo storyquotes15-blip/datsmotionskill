@@ -1,0 +1,27 @@
+{
+ "slug": "dark-3d-object",
+ "name": "Dark 3D Object",
+ "name_id": "Objek 3D Gelap",
+ "cat": "product",
+ "palette": [
+  "#1A1A1A",
+  "#E86A33",
+  "#D9D9D9",
+  "#F5E6DA"
+ ],
+ "fonts": [
+  "Archivo Black",
+  "Inter"
+ ],
+ "pacing": {
+  "cuts_per_10s": 0.6,
+  "typical_seconds": 18,
+  "shot_seconds": 16.7,
+  "ref_aspect": "16:9"
+ },
+ "category": [
+  "Produk & SaaS",
+  "Product & SaaS"
+ ],
+ "demo": false
+}

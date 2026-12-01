@@ -1,0 +1,23 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>light-prompt-saas demo</title>
+<link rel="stylesheet" href="../../../kit/base.css"><style></style></head>
+<body data-w="1080" data-h="1920" data-dur="8.0">
+
+<section class="scene" data-win="0 4.2" style="background:#f2f3f5;color:#111">
+ <div class="center" style="padding:0 70px"><div class="serif ital" data-in="fadeUp .1 .4" style="font-size:64px;color:#666">Jangan cuma dipikirkan.</div>
+ <div data-in="fadeUp .4 .4" style="font-size:72px;font-weight:700;margin:6px 0 60px">Ketik saja.</div>
+ <div class="prompt" data-in="cardUp .8 .6" style="width:900px"><span style="font-size:40px">＋</span><span id="pt" data-type style="flex:1;text-align:left">Buatkan landing page toko kopi saya</span><span style="width:64px;height:64px;border-radius:50%;background:#111;color:#fff;display:flex;align-items:center;justify-content:center">↑</span></div></div>
+</section>
+<section class="scene" data-win="4.2 8" style="background:#f2f3f5;color:#111">
+ <svg class="abs" width="1080" height="1920" style="left:0;top:0"><line x1="540" y1="960" x2="220" y2="560" stroke="#cfd4dc" stroke-width="3" data-in="fadeIn 4.40 .3"/><line x1="540" y1="960" x2="860" y2="520" stroke="#cfd4dc" stroke-width="3" data-in="fadeIn 4.48 .3"/><line x1="540" y1="960" x2="160" y2="1260" stroke="#cfd4dc" stroke-width="3" data-in="fadeIn 4.56 .3"/><line x1="540" y1="960" x2="900" y2="1300" stroke="#cfd4dc" stroke-width="3" data-in="fadeIn 4.64 .3"/><line x1="540" y1="960" x2="540" y2="380" stroke="#cfd4dc" stroke-width="3" data-in="fadeIn 4.72 .3"/><line x1="540" y1="960" x2="540" y2="1520" stroke="#cfd4dc" stroke-width="3" data-in="fadeIn 4.80 .3"/></svg>
+ <div class="abs" data-in="bounceIn 4.30 .4" style="left:150px;top:490px;width:140px;height:140px;border-radius:34px;background:#3B82F6;box-shadow:0 14px 30px rgba(0,0,0,.15);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:28px">Hero</div><div class="abs" data-in="bounceIn 4.40 .4" style="left:790px;top:450px;width:140px;height:140px;border-radius:34px;background:#FF6B6B;box-shadow:0 14px 30px rgba(0,0,0,.15);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:28px">Menu</div><div class="abs" data-in="bounceIn 4.50 .4" style="left:90px;top:1190px;width:140px;height:140px;border-radius:34px;background:#10B981;box-shadow:0 14px 30px rgba(0,0,0,.15);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:28px">Order</div><div class="abs" data-in="bounceIn 4.60 .4" style="left:830px;top:1230px;width:140px;height:140px;border-radius:34px;background:#F59E0B;box-shadow:0 14px 30px rgba(0,0,0,.15);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:28px">Promo</div><div class="abs" data-in="bounceIn 4.70 .4" style="left:470px;top:310px;width:140px;height:140px;border-radius:34px;background:#8B5CF6;box-shadow:0 14px 30px rgba(0,0,0,.15);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:28px">Logo</div><div class="abs" data-in="bounceIn 4.80 .4" style="left:470px;top:1450px;width:140px;height:140px;border-radius:34px;background:#111;box-shadow:0 14px 30px rgba(0,0,0,.15);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:28px">Bayar</div>
+ <div class="center"><div class="pill" data-in="popIn 4.4 .4" style="font-size:40px;padding:26px 40px">☕ Toko Kopi Senja</div></div>
+ <div class="abs" id="cur2" style="left:0;top:0"><svg width="44" height="54" viewBox="0 0 28 35"><path d="M2 2 L2 28 L9 21.5 L13.5 32 L18 30 L13.5 20 L23 20 Z" fill="#FF6B6B" stroke="#fff" stroke-width="2"/></svg><span class="pill" style="font-size:22px;padding:6px 14px;background:#FF6B6B;color:#fff;margin-left:20px">AI</span></div>
+</section>
+<svg class="cursor" id="cursor" viewBox="0 0 28 35" style="display:none"><path d="M2 2 L2 28 L9 21.5 L13.5 32 L18 30 L13.5 20 L23 20 Z" fill="#fff" stroke="#111" stroke-width="2" stroke-linejoin="round"/></svg>
+<script src="../../../kit/engine.js"></script>
+<script>
+const {$,$$,clamp,ease,range,lerp}=Film;
+
+Film.on(t=>{ if(t<4.2) Film.type($('#pt'),t,1.4,3.6);
+ if(t>=4.2){ const [x,y]=Film.path(t,[[4.4,900,1500],[5.4,600,1000],[6.4,240,580],[7.4,880,1320],[8,880,1320]]); const c=$('#cur2'); c.style.transform=`translate(${x}px,${y}px)`; } });
+</script></body></html>

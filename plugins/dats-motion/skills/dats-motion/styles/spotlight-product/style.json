@@ -1,0 +1,27 @@
+{
+ "slug": "spotlight-product",
+ "name": "Spotlight Product",
+ "name_id": "Produk Sorot Lampu",
+ "cat": "product",
+ "palette": [
+  "#050505",
+  "#2B2B2B",
+  "#3DDC84",
+  "#FFFFFF"
+ ],
+ "fonts": [
+  "Anton",
+  "Inter"
+ ],
+ "pacing": {
+  "cuts_per_10s": 1.3,
+  "typical_seconds": 30,
+  "shot_seconds": 7.7,
+  "ref_aspect": "16:9"
+ },
+ "category": [
+  "Produk & SaaS",
+  "Product & SaaS"
+ ],
+ "demo": false
+}

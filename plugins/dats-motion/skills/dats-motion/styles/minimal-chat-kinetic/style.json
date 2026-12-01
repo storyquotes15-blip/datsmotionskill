@@ -1,0 +1,27 @@
+{
+ "slug": "minimal-chat-kinetic",
+ "name": "Minimal Chat Kinetic",
+ "name_id": "Kinetik Chat Minimal",
+ "cat": "type",
+ "palette": [
+  "#F4F4F2",
+  "#0B0B0B",
+  "#2F7BFF",
+  "#3BE36B"
+ ],
+ "fonts": [
+  "Inter Display",
+  "Inter"
+ ],
+ "pacing": {
+  "cuts_per_10s": 3.0,
+  "typical_seconds": 31,
+  "shot_seconds": 3.4,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Tipografi & Minimal",
+  "Type & Minimal"
+ ],
+ "demo": true
+}

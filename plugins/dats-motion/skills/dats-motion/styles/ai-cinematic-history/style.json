@@ -1,0 +1,27 @@
+{
+ "slug": "ai-cinematic-history",
+ "name": "AI Cinematic History",
+ "name_id": "Sejarah Sinematik",
+ "cat": "history",
+ "palette": [
+  "#0E0B08",
+  "#C9A06A",
+  "#E9E2D0",
+  "#7C1D1D"
+ ],
+ "fonts": [
+  "Gelasio",
+  "Crimson Text"
+ ],
+ "pacing": {
+  "cuts_per_10s": 1.8,
+  "typical_seconds": 41,
+  "shot_seconds": 5.6,
+  "ref_aspect": "9:16"
+ },
+ "category": [
+  "Sejarah & Dokumenter",
+  "History & Documentary"
+ ],
+ "demo": false
+}
