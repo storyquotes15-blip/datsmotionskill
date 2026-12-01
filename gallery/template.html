@@ -51,7 +51,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 50px;color:var(--mute);fo
 dialog{border:0;padding:0;background:transparent;max-width:min(1100px,94vw);width:100%;margin:auto;color:var(--fg)}
 dialog::backdrop{background:rgba(0,0,0,.8);backdrop-filter:blur(4px)}
 .modal{display:grid;grid-template-columns:340px 1fr;background:var(--bg2);border:1px solid var(--line);border-radius:22px;overflow:hidden;max-height:90vh}
-.modal .vid{background:#000;aspect-ratio:9/16;position:relative}.modal .vid video,.modal .vid img{width:100%;height:100%;object-fit:cover;display:block}
+.modal .vid{background:#000;position:relative;align-self:start;height:min(604px,90vh)}.modal .vid video,.modal .vid img{width:100%;height:100%;object-fit:cover;display:block}
 .modal .doc{padding:30px 34px;overflow:auto}
 .doc h2{font-family:'Anton';font-weight:400;font-size:44px;text-transform:uppercase;line-height:1}.doc .en{color:var(--mute);margin:6px 0 18px}
 .doc h3{font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:var(--or);margin:22px 0 8px;font-family:'Mono'}
@@ -103,10 +103,11 @@ function draw(){
  <div class="meta"><h4>${s.name_id}</h4><small>${s.name} · ${s.category[0]}</small></div></article>`).join('');
  grid.querySelectorAll('.card').forEach(c=>{const v=c.querySelector('video');
   if(v){c.onmouseenter=()=>{v.play().catch(()=>{})};c.onmouseleave=()=>{v.pause();v.currentTime=0}}
+  if(v&&matchMedia('(hover: none)').matches){v.preload='metadata';new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){v.style.opacity=1;v.play().catch(()=>{})}else v.pause()}),{threshold:.6}).observe(c)}
   c.onclick=()=>open(S.find(s=>s.slug===c.dataset.s))});
 }
 function open(s){
- document.getElementById('mv').innerHTML=s.video?`<video src="${s.video}" autoplay muted loop playsinline controls></video>`:(s.poster?`<img src="${s.poster}">`:`<div class="sw">${s.palette.map(c=>`<i style="background:${c}"></i>`).join('')}<span>${s.name_id}</span></div>`);
+ document.getElementById('mv').innerHTML=s.video?`<video src="${s.video}" poster="${s.poster}" autoplay muted loop playsinline controls></video>`:(s.poster?`<img src="${s.poster}">`:`<div class="sw">${s.palette.map(c=>`<i style="background:${c}"></i>`).join('')}<span>${s.name_id}</span></div>`);
  document.getElementById('md').innerHTML=`<h2>${s.name_id}</h2><div class="en">${s.name} · <code>${s.slug}</code></div>
  <div class="pal">${s.palette.map(c=>`<i title="${c}" style="background:${c}"></i>`).join('')}</div>${s.doc}
  <h3>Minta ke Claude</h3><pre><button class="copy">Salin</button>Buatkan video 30 detik gaya ${s.name_id} tentang …</pre>`;

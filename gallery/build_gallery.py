@@ -28,8 +28,11 @@ for slug in sorted(os.listdir(os.path.join(SK, 'styles'))):
     d = os.path.join(SK, 'styles', slug)
     if not os.path.isfile(os.path.join(d, 'style.json')): continue
     m = json.load(open(os.path.join(d, 'style.json')))
-    m['poster'] = f'{REL}/{slug}/poster.jpg' if os.path.exists(os.path.join(d, 'poster.jpg')) else ''
-    m['video'] = f'{REL}/{slug}/demo.mp4' if os.path.exists(os.path.join(d, 'demo.mp4')) else ''
+    # preview.mp4/.jpg = contoh gaya (cuplikan video acuan); demo.mp4/poster.jpg = demo dari kode
+    pv, pj = os.path.join(d, 'preview.mp4'), os.path.join(d, 'preview.jpg')
+    m['poster'] = f'{REL}/{slug}/preview.jpg' if os.path.exists(pj) else (f'{REL}/{slug}/poster.jpg' if os.path.exists(os.path.join(d, 'poster.jpg')) else '')
+    m['video'] = f'{REL}/{slug}/preview.mp4' if os.path.exists(pv) else (f'{REL}/{slug}/demo.mp4' if os.path.exists(os.path.join(d, 'demo.mp4')) else '')
+    m['demo'] = f'{REL}/{slug}/demo.mp4' if os.path.exists(os.path.join(d, 'demo.mp4')) else ''
     m['doc'] = md(open(os.path.join(d, 'STYLE.md')).read())
     styles.append(m); cats[m['cat']] = m['category']
 order = ['type', 'collage', 'pop', 'history', 'product', 'screen', 'creator']
