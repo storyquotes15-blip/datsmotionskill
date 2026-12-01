@@ -4,7 +4,7 @@
 
 **48 gaya video motion graphic untuk Claude. Pilih gaya, ceritakan idemu, Claude membuat videonya sepenuhnya dengan kode.**
 
-[▶ Buka galeri gaya](gallery/index.html)
+[▶ Buka galeri gaya](https://storyquotes15-blip.github.io/datsmotionskill/gallery/)
 
 </div>
 
